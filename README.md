@@ -1,5 +1,7 @@
 # CopyGrade
 
+![CopyGrade UI](./screenshots/copygrade-ui.jpg)
+
 CopyGrade is a client-side color grading and 3D LUT generation application for images and videos, packaged as both a standalone single-file HTML web application (`CopyGradeV4.html`) and a native Windows desktop application built with Rust and Tauri v2 (`src-tauri/` + `ui/index.html`).
 
 ## Problem It Solves
@@ -75,7 +77,3 @@ Open `CopyGradeV4.html` directly in any modern Chromium, Firefox, or Safari brow
 - **Status:** Functional release build (`v4.0.0`).
 - **Verified:** Release executable (`copygrade.exe`), NSIS installer (`CopyGrade_4.0.0_x64-setup.exe`), and MSI installer (`CopyGrade_4.0.0_x64_en-US.msi`) built cleanly with `cargo tauri build`.
 - **Notes:** No automated test suite is currently included in the repository.
-
-## Screenshots
-
-![CopyGrade UI](./screenshots/copygrade-ui.jpg)
