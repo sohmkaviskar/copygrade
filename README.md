@@ -78,4 +78,4 @@ Open `CopyGradeV4.html` directly in any modern Chromium, Firefox, or Safari brow
 
 ## Screenshots
 
-No screenshot files are currently stored inside the `CopyGrade` repository directory.
+![CopyGrade UI](./screenshots/copygrade-ui.jpg)
